@@ -1,7 +1,7 @@
 package com.sanctuaryn.ui.theme
 
-import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 
@@ -13,7 +13,7 @@ private val Text = Color(0xFFF4F4F6)
 @Composable
 fun SanctuarynTheme(content: @Composable () -> Unit) {
     MaterialTheme(
-        colorScheme = darkColorScheme
+        colorScheme = darkColorScheme(
             primary = Red,
             onPrimary = Color.White,
             background = Background,
